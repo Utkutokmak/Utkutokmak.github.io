@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<!--
+  UTKU TOKMAK — Project Portfolio (single-file site)
+  ===================================================
+  NASIL YAYINLANIR (5 dakika, ücretsiz):
+  1. github.com/Utkutokmak hesabında yeni bir repo aç:  utkutokmak.github.io
+     (isim TAM olarak böyle olmalı — kullanıcı adın + .github.io)
+  2. Bu dosyayı repoya  index.html  adıyla yükle (Add file > Upload files).
+  3. Repo > Settings > Pages > Source: "Deploy from a branch" > Branch: main / root > Save
+  4. 1-2 dakika sonra siten yayında:  https://utkutokmak.github.io
+  5. PDF portfolyonu da aynı repoya yükle (ör. portfolio.pdf) — aşağıdaki
+     "Download full portfolio (PDF)" linki otomatik çalışır.
+
+  Başvuru formlarındaki "Portföy URL'si" alanına şunu yaz:
+     https://utkutokmak.github.io
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Utku Tokmak — AI / Machine Learning &amp; Data Science Portfolio</title>
+<meta name="description" content="Utku Tokmak — Mathematics BSc + Computer Engineering. Projects in machine learning, data science, agentic AI, signal processing and software engineering.">
+<style>
+  :root{
+    --ink:#12232f; --muted:#5c6f7d; --line:#e2e8ee;
+    --accent:#1b3a5c; --accent-soft:#eef3f8; --bg:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink); background:var(--bg); line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+
+  header{padding:64px 0 36px;border-bottom:1px solid var(--line)}
+  h1{font-size:2.6rem;letter-spacing:-.02em;line-height:1.1;font-weight:700}
+  .tag{color:var(--accent);font-weight:600;margin-top:10px;font-size:1.02rem}
+  .sub{color:var(--muted);margin-top:6px;font-size:.95rem}
+  .links{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+  .links a{
+    display:inline-block;padding:7px 14px;border:1px solid var(--line);
+    border-radius:999px;text-decoration:none;color:var(--accent);
+    font-size:.88rem;font-weight:500;transition:.15s;
+  }
+  .links a:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+  section{padding:40px 0;border-bottom:1px solid var(--line)}
+  h2{
+    font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;
+    color:var(--accent);font-weight:700;margin-bottom:22px;
+  }
+  .intro{font-size:1.06rem;color:var(--ink)}
+
+  .proj{margin-bottom:34px}
+  .proj:last-child{margin-bottom:0}
+  .ptop{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+  h3{font-size:1.16rem;font-weight:650;letter-spacing:-.01em}
+  .date{color:var(--muted);font-size:.85rem;white-space:nowrap}
+  .ctx{color:var(--muted);font-size:.9rem;font-style:italic;margin-top:2px}
+  .proj p{margin-top:10px;color:#243642}
+  .metrics{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+  .m{
+    background:var(--accent-soft);color:var(--accent);font-weight:600;
+    font-size:.82rem;padding:5px 11px;border-radius:6px;
+  }
+  .stack{margin-top:11px;color:var(--muted);font-size:.86rem}
+  .stack b{color:var(--ink);font-weight:600}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+  .grid h4{font-size:.92rem;font-weight:650;margin-bottom:5px}
+  .grid p{color:var(--muted);font-size:.88rem}
+
+  footer{padding:36px 0 64px;color:var(--muted);font-size:.9rem}
+  footer a{color:var(--accent)}
+
+  @media(max-width:600px){
+    header{padding:44px 0 28px} h1{font-size:2rem}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+  <h1>Utku Tokmak</h1>
+  <div class="tag">AI &amp; Machine Learning · Data Science · Agentic AI</div>
+  <div class="sub">Mathematics (BSc) · Computer Engineering (BSc Minor) — Istanbul Medeniyet University · Istanbul, Turkey</div>
+  <div class="links">
+    <a href="mailto:utkumavi10@gmail.com">Email</a>
+    <a href="https://github.com/Utkutokmak" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://linkedin.com/in/utku-tokmak" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="portfolio.pdf" target="_blank">Full portfolio (PDF)</a>
+  </div>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p class="intro">
+    I build end-to-end machine learning and data pipelines on real, noisy, imbalanced data —
+    from SQL extraction and feature engineering through nested cross-validation, calibration and
+    explainability, to containerised deployment. My background combines a completed Mathematics
+    degree (probability, statistics, linear algebra) with a Computer Engineering minor, and four
+    internships spanning deep-tech R&amp;D, data analytics and corporate IT.
+  </p>
+</section>
+
+<section>
+  <h2>Selected Projects</h2>
+
+  <div class="proj">
+    <div class="ptop">
+      <h3>TrustAI — Agentic AI Decision &amp; Orchestration Platform</h3>
+      <span class="date">Jul – Aug 2026</span>
+    </div>
+    <div class="ctx">ArVis Technology, Teknopark Istanbul — owner of the Decision Review &amp; Safety module</div>
+    <p>
+      A four-layer, production-grade agentic AI platform for the Turkish financial sector, unifying five
+      specialist AI services — regulatory RAG Q&amp;A, fraud/deepfake detection, forensic analysis, voice
+      anti-spoofing and sales analytics — under a shared REST/JSON contract to deliver one auditable verdict.
+      I designed the statistics-based <b>risk-scoring engine</b> that fuses weighted risk signals into a single
+      score, auto-approving cases below threshold and escalating the rest to human-in-the-loop review. I also
+      built <b>episodic memory</b>, an <b>append-only audit log</b> for full traceability, and the chunking and
+      embedding pipeline that ties every verdict back to its regulatory basis.
+    </p>
+    <div class="metrics">
+      <span class="m">5 AI services unified</span>
+      <span class="m">474 regulatory chunks indexed</span>
+      <span class="m">2nd of 6 at Demo Day</span>
+    </div>
+    <div class="stack"><b>Stack:</b> NestJS · TypeScript · AWS Bedrock · MongoDB Atlas Vector Search · Hexagonal Architecture</div>
+  </div>
+
+  <div class="proj">
+    <div class="ptop">
+      <h3>SafeVoice — Voice Deepfake &amp; Anti-Spoofing Detection</h3>
+      <span class="date">Oct 2025 – Jun 2026</span>
+    </div>
+    <div class="ctx">Graduation project · Funded by a TÜBİTAK 2209-A undergraduate research grant</div>
+    <p>
+      A Turkish speaker anti-spoofing system detecting synthesised, replayed and voice-converted attacks,
+      aimed at identity fraud in banking and public-safety contexts. Built an end-to-end audio pipeline
+      (noise filtering, segmentation, augmentation) and fine-tuned a <b>Wav2Vec2</b> transformer backbone
+      with a multi-task head jointly learning anti-spoofing and emotion recognition, using emotion cues to
+      improve robustness against replay attacks. Fused classical signal-processing features (Fourier
+      transforms, wavelets) with transformer embeddings, then calibrated confidence scores with temperature
+      scaling and selected the operating point via Youden-J threshold optimisation.
+    </p>
+    <div class="metrics">
+      <span class="m">95% accuracy</span>
+      <span class="m">0.98 AUC</span>
+      <span class="m">94.7% F1</span>
+      <span class="m">+10 pts from threshold tuning</span>
+    </div>
+    <div class="stack"><b>Stack:</b> Python · PyTorch · Wav2Vec2 (HuggingFace) · librosa · Gradio</div>
+  </div>
+
+  <div class="proj">
+    <div class="ptop">
+      <h3>End-to-End Data Analytics on a Live Production Database</h3>
+      <span class="date">Jan – Apr 2026</span>
+    </div>
+    <div class="ctx">VeriSimple — online research-participant platform (AWS RDS / SQL Server)</div>
+    <p>
+      Built the analytics layer over a live production database: three SQL extraction queries feeding a
+      Python/Pandas pipeline, recurring dashboards, and Docker containerisation so reporting became
+      reproducible rather than manual. Measured completion KPIs across <b>10,173 sessions</b>, exposed a
+      heavily right-skewed usage distribution (mean 85.5 min vs. median 3.4 min), and ran root-cause
+      analysis showing no single surface variable predicted completion — content quality and study design
+      did. Also optimised SQL performance through execution-plan analysis, composite indexes and CTE
+      rewrites, monitoring plan regressions via Query Store DMVs, and documented the whole schema in a
+      Data Dictionary.
+    </p>
+    <div class="metrics">
+      <span class="m">10,173 sessions analysed</span>
+      <span class="m">89.4% completion rate</span>
+      <span class="m">Reproducible reporting pipeline</span>
+    </div>
+    <div class="stack"><b>Stack:</b> SQL Server · Azure Data Studio · Python (Pandas, NumPy) · Matplotlib · Seaborn · Docker</div>
+  </div>
+
+  <div class="proj">
+    <div class="ptop">
+      <h3>Quality Grading Classifier with Explainable Decisions</h3>
+      <span class="date">Spring 2026</span>
+    </div>
+    <div class="ctx">MAT418 Introduction to Machine Learning</div>
+    <p>
+      Multi-class quality prediction from 40+ sensory and physical measurements — structurally the same
+      problem as automated quality inspection on a production line. Prevented data leakage by isolating the
+      test set before any scaling or class balancing, applying SMOTE only inside training folds. Built an
+      original <b>4-algorithm voting feature-selection ensemble</b> (Pearson correlation, ANOVA F-test,
+      Random Forest importance, RFE) and tuned models under nested 5×3 cross-validation. Used <b>SHAP</b> to
+      verify the model's top decision drivers matched domain-expert grading criteria.
+    </p>
+    <div class="metrics">
+      <span class="m">0.955 accuracy</span>
+      <span class="m">0.944 macro-F1</span>
+      <span class="m">1,339 samples · 3 classes</span>
+    </div>
+    <div class="stack"><b>Stack:</b> Python · scikit-learn · XGBoost · imbalanced-learn (SMOTE) · SHAP</div>
+  </div>
+
+  <div class="proj">
+    <div class="ptop">
+      <h3>Sensor-Signal Classification &amp; Regression</h3>
+      <span class="date">Fall 2025</span>
+    </div>
+    <div class="ctx">BİL475 Pattern Recognition</div>
+    <p>
+      Two supervised regimes on physical sensor data. <b>Classification:</b> predicted indoor room location
+      from 7 Wi-Fi RSSI channels, benchmarking XGBoost, SVM-RBF and KNN, and localised the residual error
+      to a single physically explainable class pair via confusion matrices and PCA projection.
+      <b>Regression:</b> predicted the scaled sound pressure level of a NACA-0012 airfoil from five physical
+      parameters, diagnosing residual structure to explain where each model fails. Both used
+      <b>nested 3-fold cross-validation</b> with test folds fully excluded from hyper-parameter search.
+    </p>
+    <div class="metrics">
+      <span class="m">98.15% accuracy (classification)</span>
+      <span class="m">R² 0.930 (regression)</span>
+      <span class="m">MAE 1.29</span>
+    </div>
+    <div class="stack"><b>Stack:</b> Python · scikit-learn · XGBoost · nested cross-validation</div>
+  </div>
+
+  <div class="proj">
+    <div class="ptop">
+      <h3>Multi-Client Concurrent File Transfer System</h3>
+      <span class="date">2024</span>
+    </div>
+    <div class="ctx">System Programming</div>
+    <p>
+      A multi-threaded TCP server accepting concurrent client connections, each handled on a dedicated
+      thread so a single slow peer never blocks the others. Designed a custom binary protocol for metadata
+      and payload transfer, handling partial reads and stream flushing correctly, and coordinated clean
+      shutdown with <code>CountDownLatch</code> so in-flight transfers complete before exit.
+    </p>
+    <div class="stack"><b>Stack:</b> Java · TCP sockets · multithreading · Swing</div>
+  </div>
+
+</section>
+
+<section>
+  <h2>Also In The Portfolio</h2>
+  <div class="grid">
+    <div>
+      <h4>CNN Architecture Benchmarking</h4>
+      <p>AlexNet, VGG16/19, ResNet50 and GoogLeNet compared under transfer learning in PyTorch; ResNet50 best at ≈94.5%.</p>
+    </div>
+    <div>
+      <h4>E-Commerce Usability Evaluation</h4>
+      <p>Shneiderman's 8 Golden Rules applied to Trendyol: 3 personas, user testing with 9 evaluators (SUMI, TAM), 10+ Figma mock-ups.</p>
+    </div>
+    <div>
+      <h4>Pursuit-Curve Modelling</h4>
+      <p>Derived and numerically solved pursuit trajectories with Euler and Runge–Kutta schemes; sensitivity analysis on speed ratio.</p>
+    </div>
+    <div>
+      <h4>Database Systems &amp; SQL Case Studies</h4>
+      <p>3NF schema design, clustered/non-clustered indexing, triggers, stored procedures, CTEs and window functions.</p>
+    </div>
+    <div>
+      <h4>Tequilas — Full-Stack Web Application</h4>
+      <p>Layered C# / ASP.NET Core MVC system with Entity Framework Core migrations and role-based access via ASP.NET Identity.</p>
+    </div>
+    <div>
+      <h4>WeatherApp — Android Application</h4>
+      <p>REST integration via Retrofit/Gson, GPS location detection, RecyclerView layouts, built collaboratively via Git PR review.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Technical Skills</h2>
+  <div class="grid">
+    <div>
+      <h4>Machine Learning &amp; Data Science</h4>
+      <p>PyTorch, scikit-learn, XGBoost, Pandas, NumPy; classification &amp; regression, anomaly detection, feature selection, SMOTE, PCA/t-SNE/UMAP, nested cross-validation, calibration (temperature scaling, ECE), SHAP.</p>
+    </div>
+    <div>
+      <h4>Agentic AI &amp; LLM</h4>
+      <p>Agentic orchestration, risk scoring &amp; decision fusion, human-in-the-loop, episodic memory, audit logging, RAG, document chunking, vector search.</p>
+    </div>
+    <div>
+      <h4>Data Engineering &amp; MLOps</h4>
+      <p>SQL Server, T-SQL, PL/SQL, AWS RDS, Azure Data Studio; ETL pipelines, query optimisation, Docker, Gradio deployment, dashboards.</p>
+    </div>
+    <div>
+      <h4>Programming &amp; Systems</h4>
+      <p>Python, Java, C#, SQL, JavaScript, Dart; OOP, data structures &amp; algorithms, multi-threaded socket programming, TCP/IP, Linux, Git.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>
+    Full technical reports and source code available on request ·
+    <a href="mailto:utkumavi10@gmail.com">utkumavi10@gmail.com</a> ·
+    <a href="https://github.com/Utkutokmak" target="_blank" rel="noopener">github.com/Utkutokmak</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>
